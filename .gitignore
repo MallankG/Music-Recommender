@@ -57,3 +57,6 @@ ENV/
 *refresh_token*
 *api_key*
 *secret_key*
+# spotipy token cache
+.cache
+.cache-*
